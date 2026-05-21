@@ -1,0 +1,14 @@
+# Compiled class files
+*.class
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
